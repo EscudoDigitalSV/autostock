@@ -202,6 +202,12 @@ Salidas del día y del mes, alertas de stock bajo y valor del inventario, con hi
 2. Haz clic en **Ejecutar de todas formas**.
 3. Abre `AutoStock.exe` e inicia sesión.
 
+<div align="center">
+
+<img src="https://github.com/escudodigitalsv/applockerpro/blob/aea72c6f141e471c3751d2afb4370da7f3b25cf3/img/SmartScreen.gif" alt="Cómo ejecutar AutoStock" width="250">
+
+</div>
+
 > [!TIP]
 > Este procedimiento generalmente solo es necesario la primera vez que se ejecuta el programa.
 

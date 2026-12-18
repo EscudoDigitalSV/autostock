@@ -12,8 +12,7 @@
 
 <div align="center">
   <h2>📸 Captura de Pantalla</h2>
-  <!-- Sube una captura del panel principal a tu repositorio y cambia esta ruta -->
-  <img src="https://raw.githubusercontent.com/EscudoDigitalSV/autostock/main/img/captura.png" alt="AutoStock Pro Interface" width="600">
+  <img src="https://i.servimg.com/u/f34/20/32/08/60/panel_10.jpg" alt="AutoStock Interface" width="650">
 </div>
 
 ---

@@ -2,7 +2,7 @@
 
 > ## 📦 Control de Inventario para Negocios de Repuestos Usados — Windows 10 & 11
 >
-> AutoStock Pro es un sistema de control de inventario diseñado para negocios de repuestos y autopartes usadas. Organiza tus repuestos con fotos, registra de qué vehículo donante salió cada pieza, descuenta el stock en cada salida por venta y mantén todo el historial a la mano.
+> AutoStock Pro es un sistema de control de inventario diseñado para negocios de repuestos usados. Organiza tus repuestos con fotos, registra de qué vehículo donante salió cada pieza, descuenta el stock en cada salida por venta y mantén todo el historial a la mano.
 >
 > No factura ni cobra: se complementa con el sistema de facturación que ya uses, y permite anotar el número de factura en cada salida.
 >
@@ -201,12 +201,6 @@ Salidas del día y del mes, alertas de stock bajo y valor del inventario, con hi
 1. Haz clic en **Más información**.
 2. Haz clic en **Ejecutar de todas formas**.
 3. Abre `AutoStock.exe` e inicia sesión.
-
-<div align="center">
-
-<img src="https://github.com/escudodigitalsv/applockerpro/blob/aea72c6f141e471c3751d2afb4370da7f3b25cf3/img/SmartScreen.gif" alt="Cómo ejecutar AutoStock" width="250">
-
-</div>
 
 > [!TIP]
 > Este procedimiento generalmente solo es necesario la primera vez que se ejecuta el programa.

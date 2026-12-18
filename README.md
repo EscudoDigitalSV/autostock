@@ -1,4 +1,4 @@
-# AutoStock Pro 1.0.0
+# <img src="https://i.servimg.com/u/f34/20/32/08/60/engran10.png" width="40" height="32"> AutoStock 1.0.0
 
 > ## 📦 Control de Inventario para Negocios de Repuestos Usados — Windows 10 & 11
 >

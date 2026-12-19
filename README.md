@@ -103,7 +103,7 @@ Salidas del día y del mes, alertas de stock bajo y valor del inventario, con hi
 ---
 
 <p align="center">
-  <a href="https://github.com/EscudoDigitalSV/autostock/releases">
+  <a href="https://github.com/EscudoDigitalSV/autostock/releases/download/v1.0.0/AutoStock.exe">
     <img src="https://img.shields.io/github/downloads/EscudoDigitalSV/autostock/total?style=for-the-badge&color=28a745&logo=github" alt="Descargas">
   </a>
 </p>

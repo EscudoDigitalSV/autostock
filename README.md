@@ -80,14 +80,14 @@ Salidas del día y del mes, alertas de stock bajo y valor del inventario, con hi
 <td><b>Acción</b></td>
 
 <td align="center">
-<a href="https://github.com/EscudoDigitalSV/autostock/releases/latest">
+<a href="https://github.com/EscudoDigitalSV/autostock/releases/download/v1.0.0/AutoStock.exe">
 <img src="https://img.shields.io/badge/PROBAR_GRATIS-blue?style=for-the-badge&logo=windows11&logoColor=white">
 </a>
 </td>
 
 <td colspan="2" align="center">
 
-<a href="https://www.escudodigitalsv.com/autostock">
+<a href="https://www.escudodigitalsv.com">
 <img src="https://img.shields.io/badge/🛒_COMPRAR_AHORA-escudodigitalsv.com-blue?style=for-the-badge">
 </a>
 
@@ -103,7 +103,7 @@ Salidas del día y del mes, alertas de stock bajo y valor del inventario, con hi
 ---
 
 <p align="center">
-  <a href="https://github.com/EscudoDigitalSV/autostock/releases/download/v1.0.0/AutoStock.exe">
+  <a href="https://github.com/EscudoDigitalSV/autostock/releases">
     <img src="https://img.shields.io/github/downloads/EscudoDigitalSV/autostock/total?style=for-the-badge&color=28a745&logo=github" alt="Descargas">
   </a>
 </p>
